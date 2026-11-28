@@ -36,7 +36,7 @@ Using a PivotTable, the devices were sorted into three categories: *Compliant*, 
 
 To identify why the 234 devices are non-compliant, another PivotTable was created. This time, it counts the occurrences of each entry in the *Reason* column of the data table.
 
-![Reasons for non-compliance](./en/images/non-compliance-reason.png)
+![Reasons for non-compliance](./images/en/non-compliance-reason.png)
 
 Among the 234 non-compliant devices, 15 have a non-compliant Chrome version, 105 have a non-compliant OS version, and the remaining devices have both non-compliant OS and Chrome versions.
 

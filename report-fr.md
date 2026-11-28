@@ -1,7 +1,7 @@
 # Rapport Excel
 
 Ce rapport aborde les points suivants:
-1. [Conformité des appareils électroniques](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#1-conformit%C3%A9-des-appareils-%C3%A9lectroniques-1)
+1. [Conformité des appareils électroniques](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#1-conformit%C3%A9-des-appareils-%C3%A9lectroniques)
 2. État de la batterie et des appareils
 3. Utilisation des disques
 

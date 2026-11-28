@@ -1,7 +1,7 @@
 # Excel Report
 
 This report approaches these following points:
-1. [Device compliance](https://github.com/bhagyasree-9/Excel/blob/main/report_EN.md#1-device-compliance)
+1. [Device compliance](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#1-device-compliance)
 2. [Battery and device health]()
 3. [Disk usage]()
 
@@ -30,13 +30,13 @@ Any Chrome version older than 140.0.0.0 was considered non-compliant. The `IF()`
 
 ### 1.3. Results
 
-![Device Compliance](./images/device_compliance.png)
+![Device Compliance](./images/en/device-compliance.png)
 
 Using a PivotTable, the devices were sorted into three categories: *Compliant*, *Non-compliant* or *Not a device*. The chart generated from it shows that there are 234 non-compliant devices, 140 compliant devices and 126 elements that are not devices.
 
 To identify why the 234 devices are non-compliant, another PivotTable was created. This time, it counts the occurrences of each entry in the *Reason* column of the data table.
 
-![Reasons for non-compliance](./images/non_compliance_reason.png)
+![Reasons for non-compliance](./en/images/non-compliance-reason.png)
 
 Among the 234 non-compliant devices, 15 have a non-compliant Chrome version, 105 have a non-compliant OS version, and the remaining devices have both non-compliant OS and Chrome versions.
 

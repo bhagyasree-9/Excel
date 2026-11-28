@@ -32,9 +32,9 @@ Any Chrome version older than 140.0.0.0 was considered non-compliant. The `IF()`
 
 ![Device Compliance](./images/en/device-compliance.png)
 
-Using a PivotTable, the devices were sorted into three categories: *Compliant*, *Non-compliant* or *Not a device*. The chart generated from it shows that there are 234 non-compliant devices, 140 compliant devices and 126 elements that are not devices.
+Using a Pivot table, the devices were sorted into three categories: *Compliant*, *Non-compliant* or *Not a device*. The chart generated from it shows that there are 234 non-compliant devices, 140 compliant devices and 126 elements that are not devices.
 
-To identify why the 234 devices are non-compliant, another PivotTable was created. This time, it counts the occurrences of each entry in the *Reason* column of the data table.
+To identify why the 234 devices are non-compliant, another Pivot table was created. This time, it counts the occurrences of each entry in the *Reason* column of the data table.
 
 ![Reasons for non-compliance](./images/en/non-compliance-reason.png)
 

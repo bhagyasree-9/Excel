@@ -32,5 +32,13 @@ Toute version de Chrome antérieure à `140.0.0.0` était considérée comme non
 
 ![Conformité des appareils](./images/fr/conformite-appareils.png)
 
+À l’aide d’un tableau croisé dynamique, les appareils ont été répartis en trois catégories : *Conforme*, *Non conforme* ou *Pas un appareil*. Le graphique obtenu montre que 234 appareils ne sont pas conformes, 140 le sont, et que 126 éléments ne sont pas des appareils.
+
+Pour comprendre pourquoi ces 234 appareils ne sont pas conformes, un autre tableau croisé dynamique a été créé. Cette fois, il permet de compter le nombre d’occurrences de chaque valeur dans la colonne *Reason* du tableau de données.
+
+![Raisons de non-conformité](./images/fr/raisons-non-conformite.png)
+
+Parmi les 234 appareils non conformes, 15 ont une version de Chrome non conforme, 105 ont une version d'OS non conforme, et les autres ont des versions non conformes à la fois de Chrome et de l'OS.
+
 
 

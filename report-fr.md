@@ -1,21 +1,9 @@
 # Rapport Excel
 
 Ce rapport aborde les points suivants:
-1. Conformité des appareils électroniques
+1. [Conformité des appareils électroniques](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#1-conformit%C3%A9-des-appareils-%C3%A9lectroniques-1)
 2. État de la batterie et des appareils
 3. Utilisation des disques
-
-## 1. Conformité des appareils électroniques
-
-Deux conditions etaient necessaires pour qu'un appareil soit considere conforme:
-1. Sa version du systeme d'exploitation devait etre conforme
-2. Sa version de Chrome devait etre conforme# Rapport Excel
-
-Ce rapport porte sur les points suivants:
-1. Conformité des appareils électroniques
-2. État des batteries et des appareils
-3. Utilisation des disques
-
 
 ## 1. Conformité des appareils électroniques
 
@@ -40,7 +28,9 @@ Les versions d’OS ont été extraites dans un nouveau tableau à l’aide de l
 
 Toute version de Chrome antérieure à `140.0.0.0` était considérée comme non conforme. Les fonctions `IF()` et `TEXTSPLIT()` ont été utilisées pour évaluer chaque version de Chrome selon cette exigence, en renvoyant `TRUE` si la version était conforme et `FALSE` dans le cas contraire.
 
-### 1.3. Resultats
+### 1.3. Résultats
 
-![Conformite des appareils](./images/device_compliance.png)
+![Conformité des appareils](./images/fr/conformite-appareils.png)
+
+
 

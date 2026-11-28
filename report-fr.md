@@ -7,7 +7,7 @@ Ce rapport aborde les points suivants:
 
 ## 1. Conformité des appareils électroniques
 
-Deux conditions étaient nécessairespour qu’un appareil soit considéré comme conforme :
+Deux conditions étaient nécessaires pour qu’un appareil soit considéré comme conforme :
 1. Sa version du système d’exploitation devait être conforme aux exigences
 2. Sa version de Chrome devait être conforme aux exigences
 
@@ -39,6 +39,7 @@ Pour comprendre pourquoi ces 234 appareils ne sont pas conformes, un autre table
 ![Raisons de non-conformité](./images/fr/raisons-non-conformite.png)
 
 Parmi les 234 appareils non conformes, 15 ont une version de Chrome non conforme, 105 ont une version d'OS non conforme, et les autres ont des versions non conformes à la fois de Chrome et de l'OS.
+
 
 
 

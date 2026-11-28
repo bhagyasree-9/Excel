@@ -1,7 +1,7 @@
 # Excel Report
 
 This report approaches these following points:
-1. Device compliance
+1. [Device compliance](https://github.com/bhagyasree-9/Excel/blob/main/report_EN.md#1-device-compliance)
 2. Battery and device health
 3. Disk usage
 

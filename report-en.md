@@ -2,10 +2,15 @@
 
 This report approaches these following points:
 1. [Device compliance](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#1-device-compliance)
-2. [Battery and device health]()
+2. [Battery and device health](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#2-battery-and-device-health)
 3. [Disk usage]()
 
 ## 1. Device Compliance
+
+For device compliance, these following elements were considered as *devices*:
+- Laptops
+- Tablets
+- Mobiles
 
 Two conditions were required for a device to be compliant:
 1. Its OS version had to be compliant.
@@ -40,3 +45,59 @@ To identify why the 234 devices are non-compliant, another Pivot table was creat
 
 Among the 234 non-compliant devices, 15 have a non-compliant Chrome version, 105 have a non-compliant OS version, and the remaining devices have both non-compliant OS and Chrome versions.
 
+## 2. Battery and Device Health
+
+For the devices' health, these folloing elements were considered as *devices*:
+- Laptops
+- Tablets
+- Mobiles
+- Headphones
+
+Battery and device health were considered using these 2 points:
+1. The battery must be above a predefined health threshold to be considered healthy.
+2. The device must have more than 365 days remaining until its defined end date to be considered healthy from a lifecycle perspective.
+
+The following columns were used to consider a device's health:
+- **Battery_mAH**: The battery's current estimated capacity
+- **Design_Battery_mAH**: The battery's original estimated capacity
+- **Battery_Health**: The battery's health in percentage calculated with the formula $ \frac{\text{Battery\_mAh}}{\text{Design\_Battery\_mAh}} $
+- **Battery_Status**: The battery's status according to the value calculated in *Battery_Health*
+- **End_Date**: The device's defined end date
+- **Days_Until_End**: Uses the `DAYS()` function to calculate the number of days remaining for a device
+- **Lifecycle_Status**: The device's lifecycle status according to the days remaining in *Days_Until_End*
+
+### 2.1. Battery Status
+
+The *Battery_mAH* and *Design_Battery_mAH* were given values. The battery's capaciy percentage was calculated in the *Battery_Health* column by using this formula: $ \frac{\text{Battery\_mAh}}{\text{Design\_Battery\_mAh}} $.
+Then, the battery status was defined in the *Battery_Status* column by using the defined criteria in the table below:
+
+| Battery Health | Battery Status |
+| :------------: | :------------: |
+| 90-100%        | **Excellent**  |
+| 80-89%         | **Good**       |
+| 70-79%         | **Degraded**   |
+| Below 70%      | **Critical**   | 
+
+### 2.2. Device Lifecycle Status
+
+The *End_Date* column contained given date values. The remaining days were calculated using the `DAYS()` function and inserted in 
+the *Days_Until_End* column. After that, the device's lifecycle status was set according to this table:
+
+| Days Until End | Lifecycle Status |
+| :---: | :---: |
+More than 365 days | **Active**
+Between 1 and 365 days | **Near End of Life**
+Under 0 days and listed as active | **End of Life**
+Under 0 days and listed as inactive | **Retired**
+
+### 2.3. Results
+
+![Battery Status](./images/en/battery-status.png)
+
+Using a new Pivot table, devices were sorted into their battery section: *Excellent*, *Good*, *Degraded* or *Critical*. The chart generted from it shows the follwing: 54 device's batteries are excellent, while 129 have good battery capacity. On the other hand, 93 devices have degraded batteries and 121 devices' batteries are in a critical state.
+
+Now, to check the devices' lifecycle, another Pivot chart was generated:
+
+![Lifecycle Status](./images/en/lifecycle-status.png)
+
+Using the *Lifecycle_Status* column, a Pivot table and a chart were generated. They show that 75% of the devices are *Active*, while 13% are *Near End of Life*, 6% are at *End of Life*, and the remaining 6% are *Retired*.

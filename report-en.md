@@ -68,7 +68,7 @@ The following columns were used to consider a device's health:
 
 ### 2.1. Battery Status
 
-The *Battery_mAH* and *Design_Battery_mAH* were given values. The battery's capaciy percentage was calculated in the *Battery_Health* column by using this formula: $ \frac{\text{Battery\_mAh}}{\text{Design\_Battery\_mAh}} $.
+*Battery_mAH* and *Design_Battery_mAH* were given values. The battery's capacity percentage was calculated in the *Battery_Health* column by using this formula: $ \frac{\text{Battery\_mAh}}{\text{Design\_Battery\_mAh}} $.
 Then, the battery status was defined in the *Battery_Status* column by using the defined criteria in the table below:
 
 | Battery Health | Battery Status |
@@ -94,7 +94,7 @@ Under 0 days and listed as inactive | **Retired**
 
 ![Battery Status](./images/en/battery-status.png)
 
-Using a new Pivot table, devices were sorted into their battery section: *Excellent*, *Good*, *Degraded* or *Critical*. The chart generted from it shows the follwing: 54 device's batteries are excellent, while 129 have good battery capacity. On the other hand, 93 devices have degraded batteries and 121 devices' batteries are in a critical state.
+Using a new Pivot table, devices were sorted into their battery section: *Excellent*, *Good*, *Degraded* or *Critical*. The chart generated from it shows the following: 54 device's batteries are excellent, while 129 have good battery capacity. On the other hand, 93 devices have degraded batteries and 121 devices' batteries are in a critical state.
 
 Now, to check the devices' lifecycle, another Pivot chart was generated:
 

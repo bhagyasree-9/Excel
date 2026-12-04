@@ -96,8 +96,8 @@ Under 0 days and listed as inactive | **Retired**
 
 Using a new Pivot table, devices were sorted into their battery section: *Excellent*, *Good*, *Degraded* or *Critical*. The chart generated from it shows the following: 54 device's batteries are excellent, while 129 have good battery capacity. On the other hand, 93 devices have degraded batteries and 121 devices' batteries are in a critical state.
 
-Now, to check the devices' lifecycle, another Pivot chart was generated:
+Now, to check the devices' lifecycle, using the *Lifecycle_Status* column, another Pivot chart was generated:
 
 ![Lifecycle Status](./images/en/lifecycle-status.png)
 
-Using the *Lifecycle_Status* column, a Pivot table and a chart were generated. They show that 75% of the devices are *Active*, while 13% are *Near End of Life*, 6% are at *End of Life*, and the remaining 6% are *Retired*.
+It shows that 75% of the devices are *Active*, while 13% are *Near End of Life*, 6% are at *End of Life*, and the remaining 6% are *Retired*.

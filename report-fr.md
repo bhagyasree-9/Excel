@@ -3,7 +3,7 @@
 Ce rapport aborde les points suivants:
 1. [Conformité des appareils électroniques](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#1-conformit%C3%A9-des-appareils-%C3%A9lectroniques)
 2. [État de la batterie et des appareils](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#2-%C3%A9tat-des-batteries-et-des-appareils)
-3. [Utilisation des disques]()
+3. [Utilisation de l'espace disque]()
 
 ## 1. Conformité des appareils électroniques
 

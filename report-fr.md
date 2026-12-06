@@ -102,3 +102,46 @@ Ensuite, afin de vérifier le cycle de vie des appareils, un autre graphique cro
 ![Statut du cycle de vie](./images/fr/statut-cycle-vie.png)
 
 Celui-ci montre que 75 % des appareils sont *En service*, tandis que 13 % sont en *Fin de vie imminente*, 6 % sont en *Fin de vie* et les 6 % restants sont *Retirés du service*.
+
+## 3. Utilisation du l'espace disque
+
+Pour l'utilisation de l'espace disque, les éléments suivants ont été considérés comme des *appareils* :
+- Ordinateurs portables
+- Tablettes
+- Mobiles
+
+Les colonnes suivantes ont été utilisées pour déterminer l'utilisation du stockage d'un appareil :
+- **Storage_GB** : La capacité de stockage du disque en Go.
+- **Storage_Used_GB** : La quantité de stockage utilisée en Go.
+- **Storage_Available_GB** : La capacité de stockage restante, calculée à l'aide des colonnes *Storage_GB* et *Storage_Used_GB*.
+- **Storage_Usage** : Le pourcentage de stockage utilisé, calculé à l'aide des colonnes *Storage_GB* et *Storage_Used_GB*.
+- **Storage_Status** : L'état du disque selon la valeur de *Storage_Usage*.
+
+### 3.1. Utilisation du stockage
+
+Comme la quantité de stockage utilisée en Go était déjà donnée, la quantité de stockage disponible en Go a été calculée à l'aide de cette formule :
+
+$ {\text{Storage\_GB}} - {\text{Storage\_Used\_GB}} $
+
+Le pourcentage de stockage utilisé a été calculé dans la colonne *Storage_Usage* à l'aide de cette formule :
+
+$ \frac{\text{Storage\_Used\_GB}}{\text{Storage\_GB}} $
+
+Il a ensuite été utilisé pour déterminer l'état des disques.
+
+### 3.2. État du stockage
+
+L'état du stockage d'un disque a été déterminé à l'aide des valeurs obtenues dans *Storage_Usage*. Un état a été attribué à chaque disque selon le tableau suivant :
+
+| Utilisation du stockage | État du stockage |
+| :---: | :---: |
+| 0-59 % | **Faible utilisation** |
+| 60-79 % | **Utilisation modérée** |
+| 80-89 % | **Utilisation élevée** |
+| 90-100 % | **Presque plein** |
+
+### 3.3. Résultats
+
+![Utilisation du stockage](./images/fr/utilisation-disque.png)
+
+Sur les 374 appareils, 212 disposent encore de beaucoup d'espace de stockage. 99 d'entre eux ont une utilisation modérée, 40 ont une utilisation élevée et 23 sont presque pleins; ce sont ceux qui devraient être examinés en priorité.

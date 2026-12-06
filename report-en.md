@@ -101,3 +101,46 @@ Now, to check the devices' lifecycle, using the *Lifecycle_Status* column, anoth
 ![Lifecycle Status](./images/en/lifecycle-status.png)
 
 It shows that 75% of the devices are *Active*, while 13% are *Near End of Life*, 6% are at *End of Life*, and the remaining 6% are *Retired*.
+
+## 3. Disk Usage
+
+For disk usage, the following elements were considered as *devices*:
+- Laptops
+- Tablets
+- Mobiles
+
+The following columns were used to determine a device's disk usage:
+- **Storage_GB**: The disk's storage capacity in GB.
+- **Storage_Used_GB**: The amount of used storage in GB.
+- **Storage_Available_GB**: The remaining storage capacity, calculated using the *Storage_GB* and *Storage_Used_GB* columns.
+- **Storage_Usage**: The percentage of storage used, calculated using the *Storage_GB* and *Storage_Used_GB* columns.
+- **Storage_Status**: The status of a disk according to the value in *Storage_Usage*.
+
+### 3.1. Storage Usage
+
+While the amount of used storage in GB was given, the available amount in GB was calculated using this formula:
+
+$ {\text{Storage\_GB}} - {\text{Storage\_Used\_GB}} $
+
+The storage usage percentage was calculated in the *Storage_Usage* column using this formula:
+
+$ \frac{\text{Storage\_Used\_GB}}{\text{Storage\_GB}} $
+
+It was then used to define the disks' status.
+
+### 3.2. Storage Status
+
+The storage status of a disk was defined using the values obtained in *Storage_Usage*. Each disk was assigned a storage status according to this table:
+
+| Storage Usage | Storage Status |
+| :---: | :---: |
+| 0-59% | **Low Usage** |
+| 60-79% | **Moderate Usage** |
+| 80-89% | **High Usage** |
+| 90-100% | **Near Full** |
+
+### 3.3. Results
+
+![Disk Usage](./images/en/disk-usage.png)
+
+Out of the 374 devices, 212 of their disks still have a lot of space remaining. 99 of them have moderate usage, 40 have high usage, and 23 of them are near full; these are the ones that would need to be inspected first.

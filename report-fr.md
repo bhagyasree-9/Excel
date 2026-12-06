@@ -3,7 +3,7 @@
 Ce rapport aborde les points suivants:
 1. [Conformité des appareils électroniques](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#1-conformit%C3%A9-des-appareils-%C3%A9lectroniques)
 2. [État de la batterie et des appareils](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#2-%C3%A9tat-des-batteries-et-des-appareils)
-3. [Utilisation de l'espace disque]()
+3. [Utilisation de l'espace disque](https://github.com/bhagyasree-9/Excel/blob/main/report-fr.md#3-utilisation-de-lespace-disque)
 
 ## 1. Conformité des appareils électroniques
 
@@ -103,7 +103,7 @@ Ensuite, afin de vérifier le cycle de vie des appareils, un autre graphique cro
 
 Celui-ci montre que 75 % des appareils sont *En service*, tandis que 13 % sont en *Fin de vie imminente*, 6 % sont en *Fin de vie* et les 6 % restants sont *Retirés du service*.
 
-## 3. Utilisation du l'espace disque
+## 3. Utilisation de l'espace disque
 
 Pour l'utilisation de l'espace disque, les éléments suivants ont été considérés comme des *appareils* :
 - Ordinateurs portables

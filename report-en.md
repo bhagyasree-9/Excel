@@ -3,7 +3,7 @@
 This report approaches these following points:
 1. [Device compliance](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#1-device-compliance)
 2. [Battery and device health](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#2-battery-and-device-health)
-3. [Disk usage]()
+3. [Disk usage](https://github.com/bhagyasree-9/Excel/blob/main/report-en.md#3-disk-usage)
 
 ## 1. Device Compliance
 

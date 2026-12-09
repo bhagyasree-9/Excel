@@ -1,4 +1,4 @@
-[English](https://github.com/bhagyasree-9/Excel/new/main?filename=README.md#excel-report) | [Français](https://github.com/bhagyasree-9/Excel/new/main?filename=README.md#rapport-excel)
+[English](https://github.com/bhagyasree-9/Excel/new/main?filename=README.md#excel-report) | [Français](https://github.com/bhagyasree-9/Excel#rapport-excel)
 
 # Excel Report
 
